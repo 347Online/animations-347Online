@@ -2,6 +2,12 @@
   "name": "animations-347online",
   "private": true,
   "version": "0.0.0",
+  "description": "Animated Videos as Companion Pieces to posts on 347Online.me",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/347Online/animations-347Online.git"
+  },
+  "author": "347Online | Katie Janzen",
   "scripts": {
     "fix": "eslint --fix",
     "format": "prettier --write .",
