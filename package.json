@@ -5,7 +5,7 @@
   "scripts": {
     "fix": "eslint --fix",
     "format": "prettier --write .",
-    "finish": "npm run fix && npm run format",
+    "finish": "yarn fix && yarn format",
     "start": "vite",
     "serve": "vite",
     "build": "tsc && vite build"
